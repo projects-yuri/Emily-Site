@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B0E1A">
+  <meta name="description" content="Demontrativo. Dez videoaulas de estatística e probabilidade.">
+  <title>Demontrativo.</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#colecao">Ir para os vídeos</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#inicio" aria-label="Demontrativo, início">Demontrativo.</a>
+      <nav aria-label="Navegação principal">
+        <a class="nav-active" href="#colecao">A coleção</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <div class="collection-intro page-width">
+      <h1>Estatística e probabilidade</h1>
+    </div>
+
+    <div class="collection-top page-width" id="colecao">
+      <h2>A coleção <span>(10)</span></h2>
+      <button type="button" id="toggle-width" aria-pressed="false">Ampliar vídeos</button>
+    </div>
+
+    <div class="collection-layout page-width">
+      <aside class="collection-aside" aria-label="Índice da coleção">
+        <div class="aside-sticky">
+          <p class="eyebrow aside-label">ÍNDICE DAS AULAS</p>
+          <nav id="collection-index" aria-label="Selecionar vídeo"></nav>
+        </div>
+      </aside>
+      <div class="mobile-index">
+        <label for="video-selector">Ir para o vídeo</label>
+        <select id="video-selector" aria-label="Escolher um dos dez vídeos"></select>
+      </div>
+      <div class="video-list" id="video-list"></div>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner page-width">
+      <a class="brand footer-brand" href="#inicio">Demontrativo.</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

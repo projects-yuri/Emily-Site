@@ -1,0 +1,33 @@
+{
+  "aula-01.mp4": {
+    "parts": [
+      "aula-01.mp4.part01",
+      "aula-01.mp4.part02",
+      "aula-01.mp4.part03"
+    ],
+    "sha256": "b3b987f5a3b916fc28100e78bfee2d993d024ce3d7f8381488588890bd0e5b1f"
+  },
+  "aula-03.mp4": {
+    "parts": [
+      "aula-03.mp4.part01",
+      "aula-03.mp4.part02",
+      "aula-03.mp4.part03"
+    ],
+    "sha256": "c170f194df98fb5c9540bcc9f1be7a487831aec21a8eb32205cdcb4aa389f962"
+  },
+  "aula-05.mp4": {
+    "parts": [
+      "aula-05.mp4.part01",
+      "aula-05.mp4.part02"
+    ],
+    "sha256": "7fd9e9714593d4079faf15fe481a140ca0c464b9617efc261b950cc6928d9fcb"
+  },
+  "aula-09.mp4": {
+    "parts": [
+      "aula-09.mp4.part01",
+      "aula-09.mp4.part02",
+      "aula-09.mp4.part03"
+    ],
+    "sha256": "990b7ea9e93c6da12a3ddf57265c120d105a7734dde77f02ebf4b97430022127"
+  }
+}
